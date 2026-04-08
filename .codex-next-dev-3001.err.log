@@ -1,0 +1,13 @@
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[browser] TypeError: Failed to fetch
+    at <unknown> (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:597:23)
+    at _handleRequest (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:951:24)
+    at _request (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:938:24)
+    at SupabaseAuthClient.signUp (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:4102:290)
+    at async handleSignUp (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/_0ebo273._.js:337:31) (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:953:17)
+[browser] TypeError: Failed to fetch
+    at <unknown> (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:597:23)
+    at _handleRequest (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:951:24)
+    at _request (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:938:24)
+    at SupabaseAuthClient.signUp (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:4102:290)
+    at async handleSignUp (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/_0ebo273._.js:337:31) (file://C:/Users/Tebogo Dipale/Downloads/Footprint Logger Platform/.next/dev/static/chunks/0dm0_%40supabase_auth-js_dist_module_0v_u57t._.js:953:17)
